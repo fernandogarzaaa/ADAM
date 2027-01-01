@@ -35,7 +35,7 @@ jobs:
           # The steps below never push; do not leave the checkout
           # credential on disk for the test runs to read.
           persist-credentials: false
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v7
         with:
           python-version: '3.12'
       - name: Install testteeth
